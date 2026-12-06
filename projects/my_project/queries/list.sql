@@ -7,3 +7,14 @@
    The library version: projects/library_example/queries/list.sql
    Write your SQL below this comment. */
 
+-- every car meet, with its host and crew, in reverse date order
+SELECT
+    m.meet_id AS id,
+    m.location AS "Location",
+    h.host_name AS "Host",
+    h.crew_name AS "Crew",
+    m.meet_date AS "Date",
+    m.entry_fee AS "Entry Fee"
+FROM car_meet m
+JOIN host h ON h.host_id = m.host_id
+ORDER BY m.meet_date DESC;

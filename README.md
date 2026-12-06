@@ -1,21 +1,22 @@
-# My Capstone Project
+# ISL300
 
 > **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
 
 **Live site:** https://your-app-name.onrender.com
-**Built by:** Your Name, CIS 4720
+**Built by:** Leo Vang, CIS 4720
 
-One or two sentences about what your site keeps track of and who would use it.
+A car meet and vehicle log web application that tracks upcoming meets, event hosts, registered attendees, and entry fees for car enthusiasts and meet organizers.
 
 **Database design**
 
 ![ER diagram](erd.png)
 
 | Table | What one row is |
-|---|---|
-| table_one | ... |
-| table_two | ... |
-| table_three | ... |
+| --- | --- |
+| host | One event host |
+| car_meet | One scheduled car meet event and its location, date, and entry fee |
+| attendee | One car expert or participant |
+| registration | One attendee's registration for a specific car meet |
 
 ---
 

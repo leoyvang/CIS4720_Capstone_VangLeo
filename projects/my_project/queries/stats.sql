@@ -7,4 +7,8 @@
 
    The library version: projects/library_example/queries/stats.sql
    Write your SQL below this comment. */
-
+---- summary numbers for the ISL300 home page
+SELECT
+    (SELECT COUNT(*) FROM car_meet) AS "Total Meets",
+    (SELECT COUNT(*) FROM registration WHERE paid = 1) AS "Paid Registrations",
+    (SELECT ROUND(AVG(entry_fee), 2) FROM car_meet) AS "Avg Entry Fee";

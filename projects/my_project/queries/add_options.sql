@@ -9,3 +9,7 @@
    The library version: projects/library_example/queries/add_author_options.sql
    Write your SQL below this comment. */
 
+-- the host_id and host_name for every host, in alphabetical order
+SELECT host_id, host_name
+FROM host
+ORDER BY host_name;

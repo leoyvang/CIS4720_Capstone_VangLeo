@@ -7,3 +7,6 @@
    The library version: projects/library_example/queries/add.sql
    Write your SQL below this comment. */
 
+-- save the new car meet, with its location, date, entry fee, and host
+INSERT INTO car_meet (location, meet_date, entry_fee, host_id)
+VALUES (:location, :meet_date, :entry_fee, :host_id);

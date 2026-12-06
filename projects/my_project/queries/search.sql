@@ -9,4 +9,17 @@
 
    The library version: projects/library_example/queries/search.sql
    Write your SQL below this comment. */
-
+-- car meets whose location, host name, or crew name contains the search words
+SELECT
+    m.meet_id AS id,
+    m.location AS "Location",
+    h.host_name AS "Host",
+    h.crew_name AS "Crew",
+    m.meet_date AS "Date",
+    m.entry_fee AS "Entry Fee"
+FROM car_meet m
+JOIN host h ON h.host_id = m.host_id
+WHERE m.location LIKE '%' || :term || '%'
+   OR h.host_name LIKE '%' || :term || '%'
+   OR h.crew_name LIKE '%' || :term || '%'
+ORDER BY m.meet_date DESC;
