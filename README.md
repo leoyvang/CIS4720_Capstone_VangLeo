@@ -1,6 +1,6 @@
 # ISL300
 
-**Live site:** https://your-app-name.onrender.com
+**Live site:** https://cis4720-capstone-vangleo.onrender.com
 **Built by:** Leo Vang, CIS 4720
 
 A car meet and vehicle log web application that tracks upcoming meets, event hosts, registered attendees, and entry fees for car enthusiasts and meet organizers.
