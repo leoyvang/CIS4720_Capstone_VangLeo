@@ -1,7 +1,5 @@
 # ISL300
 
-> **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
-
 **Live site:** https://your-app-name.onrender.com
 **Built by:** Leo Vang, CIS 4720
 
